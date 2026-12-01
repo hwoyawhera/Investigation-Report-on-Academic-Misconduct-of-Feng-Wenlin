@@ -117,13 +117,11 @@ DOI：[10.1016/j.jallcom.2026.187953](https://doi.org/10.1016/j.jallcom.2026.187
 
 - [English PDF](Wenlin-Feng-paper-analysis.en.pdf)
 
-Both reports cover 12 papers, 28 numbered observations and 32 screenshots or comparison graphics. Author lists, source locations, screenshots and detailed explanations are provided in the PDFs.
+Author lists, source locations, screenshots and detailed explanations are provided in the PDFs.
 
 ### Overview
 
 This repository documents image reuse, numerical inconsistencies, calculation discrepancies, formula errors and text-figure conflicts in 12 publications co-authored by Wenlin Feng.
-
-Feng was identified as **Dean of the Graduate School, Chongqing University of Technology**, in a [CQNews report dated 10 July 2026](https://www.cqnews.net/web/content_1525082305975480320.html).
 
 Two instances of image/plot reuse in an electrocatalysis paper form the principal basis of the research-integrity concerns presented here:
 
@@ -132,8 +130,6 @@ Two instances of image/plot reuse in an electrocatalysis paper form the principa
 2. **Three P 2p plotting polylines have identical coordinates before and after HER.** S6 represents the pre-reaction state, while S20 represents the state after 2 h HER. The three corresponding EMF polylines contain 181, 182 and 181 vertices, respectively. All 544 corresponding x/y coordinates are identical, with a maximum coordinate difference of zero.
 
 [Official supplementary material](https://ars.els-cdn.com/content/image/1-s2.0-S0021979723022907-mmc1.docx)
-
-The 544 points are vertices of published drawing objects, not raw instrument acquisition points. Registration and overlay graphics are comparisons. The separate local-correspondence lead recorded as report item 1.3 is not counted as a third confirmed instance of reuse.
 
 ### The 12 papers and principal observations
 
