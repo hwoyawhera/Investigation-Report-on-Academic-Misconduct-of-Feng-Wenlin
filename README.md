@@ -1,8 +1,10 @@
 # Investigation-Report-on-Academic-Misconduct-of-Feng-Wenlin
-Investigation Report on Academic Misconduct of Feng Wenlin, Dean of Graduate School, Chongqing University of Technology
 
-# 冯文林署名论文图像与数据问题汇总
-# Image and Data Concerns in Publications Co-authored by Wenlin Feng
+# 关于重庆理工大学研究生院院长冯文林学术不端行为的调查报告
+# Investigation Report on Academic Misconduct of Feng Wenlin, Dean of Graduate School, Chongqing University of Technology
+
+# 冯文林论文图像与数据问题汇总
+# A Summary of Image and Data Concerns in Publications by Wenlin Feng
 
 [简体中文](#简体中文) | [English](#english)
 
