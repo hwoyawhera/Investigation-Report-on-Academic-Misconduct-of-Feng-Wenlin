@@ -210,3 +210,9 @@ In the official Supporting Information, the device labels in S3(b,c) are reverse
 Paper 01 has an existing PubPeer discussion concerning the image comparisons and comparison methods:
 
 [PubPeer discussion](https://pubpeer.com/publications/7F758ECDF84486D406C3F7ECD4F0B8)
+
+## 原始文献与补充材料 / Source Papers and Supplementary Materials
+
+已收集的论文原文及对应补充材料已整理为 **Releases.zip**，可在本仓库下载。
+
+The collected full-text papers and corresponding supplementary materials are available as **Releases.zip** in this repository.
