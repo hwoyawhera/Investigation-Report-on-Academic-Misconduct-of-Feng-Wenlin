@@ -12,7 +12,7 @@
 
 ### 报告下载
 
-- [中文版 PDF](冯文林文章分析.pdf)
+- [中文版 PDF](Wenlin-Feng-paper-analysis.zh-CN.pdf)
 
 具体原文位置、作者名单、截图及分析说明见PDF。
 
