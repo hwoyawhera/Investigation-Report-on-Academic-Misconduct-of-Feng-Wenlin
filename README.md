@@ -1,26 +1,17 @@
-# 冯文林署名论文图表核查合订本 · 37项
+# 关于重庆理工大学研究生院院长冯文林学术不端行为的调查报告
 
-*Review of Published Figures and Data in Papers by Wenlin Feng · 37 entries*
+*Investigation Report on Academic Misconduct of Feng Wenlin, Dean of Graduate School, Chongqing University of Technology*
 
 ## 下载 / Downloads
 
 - [中文版 PDF](report.zh-CN.pdf) · [English PDF](report.en.pdf)
-- 脱敏论文与补充材料 / Sanitized papers and supplementary materials are linked by entry below.
-- [前8项独立长图 / Individual evidence PNGs for entries 1–8](figures/)
+- 论文与补充材料 / Papers and supplementary materials are linked by entry below.
 
 ## 内容说明 / Scope
 
-两版报告均为57页，使用相同的37项编号和页码。第1–8项涉及图像或绘图数据复用疑点，第9–37项收录公开论文中可定位的图文与计算问题。图中的原文、原图和证据标记沿用各来源材料。
+两版报告均为57页，使用相同的37项编号和页码。
 
-Both reports use the same entry numbers and pagination over 57 pages. Entries 1–8 cover possible image or plot-data reuse. Entries 9–37 document identifiable figure, reporting or calculation discrepancies. The figures retain the source excerpts and evidence markings.
-
-材料分批收录在 `materials-01/` 等文件夹中，每项在对应批次内使用报告编号。第1、3项分别以 `a/`、`b/` 对应 A、B 论文。补充文件根据实际取得的版本收录，部分 Word 附件还提供 PDF 查看版。
-
-Source materials are grouped in directories such as `materials-01/`, with an entry-numbered subdirectory for each case. For entries 1 and 3, `a/` and `b/` identify papers A and B. Supplementary formats reflect the available copies, with PDF viewing copies included for some Word supplements.
-
-材料包清理了下载标记、访问水印及可识别的本机与编辑元数据，所刊论文的公开作者、单位和 DOI 用于核对来源。
-
-The source package was checked for download marks, access watermarks and identifying workstation or editing metadata. Published author information, affiliations and DOIs identify the source papers.
+Both reports use the same entry numbers and pagination over 57 pages.
 
 ## 37项索引 / Index of the 37 entries
 
@@ -64,8 +55,6 @@ The source package was checked for download marks, access watermarks and identif
 | 36 | Stern–Volmer系数与图中散点不一致 | The Stern–Volmer coefficient disagrees with the plotted points | 56 | [10.1515/zna-2018-0244](https://doi.org/10.1515/zna-2018-0244) | — | [36](materials-03/36/) |
 | 37 | 能级表误差与所报拟合标准差无法复算 | Energy-level errors and the reported fit deviation do not reproduce | 57 | [10.1016/j.jallcom.2014.12.140](https://doi.org/10.1016/j.jallcom.2014.12.140) | — | [37](materials-03/37/) |
 
-## 核查口径 / Scope of comparison
+## 已有公开讨论 / Existing public discussion
 
-图像配准和曲线取点针对已发表图表。样品归属、测量数据和制图来源的进一步核查可结合原始记录。
-
-Image matching and trace extraction are based on the published figures. The original records would help establish the sample assignments, measurements and source of the plots.
+电催化论文在PubPeer已有公开评论，内容涉及相关图像对照与比较方法: [PubPeer discussion](https\://pubpeer.com/publications/7F758ECDF84486D406C3F7ECD4F0B8) / Paper 02 has an existing PubPeer discussion concerning the image comparisons and comparison methods: [PubPeer discussion](https\://pubpeer.com/publications/7F758ECDF84486D406C3F7ECD4F0B8)
