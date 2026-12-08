@@ -55,6 +55,12 @@ Both reports use the same entry numbers and pagination over 57 pages.
 | 36 | Stern–Volmer系数与图中散点不一致 | The Stern–Volmer coefficient disagrees with the plotted points | 56 | [10.1515/zna-2018-0244](https://doi.org/10.1515/zna-2018-0244) | — | [36](materials-03/36/) |
 | 37 | 能级表误差与所报拟合标准差无法复算 | Energy-level errors and the reported fit deviation do not reproduce | 57 | [10.1016/j.jallcom.2014.12.140](https://doi.org/10.1016/j.jallcom.2014.12.140) | — | [37](materials-03/37/) |
 
+## 原始文献与补充材料 / Source Papers and Supplementary Materials
+
+本仓库提供本报告涉及的原始论文全文及对应补充材料，所有已收集的原始材料均可直接从本仓库下载。
+
+This repository provides the full texts of the original papers and their corresponding supplementary materials referenced in this report. All collected source materials are available for direct download from this repository.
+
 ## 已有公开讨论 / Existing public discussion
 
 电催化论文在PubPeer已有公开评论，内容涉及相关图像对照与比较方法: [PubPeer discussion](https\://pubpeer.com/publications/7F758ECDF84486D406C3F7ECD4F0B8) / Paper 02 has an existing PubPeer discussion concerning the image comparisons and comparison methods: [PubPeer discussion](https\://pubpeer.com/publications/7F758ECDF84486D406C3F7ECD4F0B8)
